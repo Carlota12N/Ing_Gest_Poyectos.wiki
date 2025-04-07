@@ -9,7 +9,7 @@ Al finalizar el sprint, se celebra la **Sprint Review**, donde se presenta el in
 
 En conjunto, esta épica proporciona una guía clara y estructurada para implementar Scrum de forma efectiva, promoviendo colaboración, transparencia y entrega continua de valor.
 
-**Glosario de términos**
+# **Glosario de términos**
 ## Scrum Master
 Facilitador del equipo Scrum, responsable de asegurar que se sigan los principios y prácticas de Scrum. Elimina obstáculos y promueve la mejora continua.
 
@@ -40,22 +40,27 @@ Resultado del trabajo realizado durante un sprint. Debe ser funcional, usable y 
 ## Definition of Done (DoD)
 Criterios acordados que determinan cuándo una tarea o historia está completamente terminada.
 
-**Diagrama conceptual**
+# **Diagrama conceptual**
 
-**Preguntas de comprensión**
+# **Preguntas de comprensión**
 ## 1. ¿Cuál es el rol principal del Scrum Master dentro del equipo?
-Respuesta: El Scrum Master facilita la correcta aplicación del marco Scrum, elimina impedimentos y ayuda al equipo a mejorar continuamente su proceso de trabajo.
+El Scrum Master facilita la correcta aplicación del marco Scrum, elimina impedimentos y ayuda al equipo a mejorar continuamente su proceso de trabajo.
 
 ## 2. ¿Qué función cumple el Product Owner en la gestión del backlog?
-Respuesta: El Product Owner es responsable de priorizar y refinar los elementos del product backlog para maximizar el valor del producto, asegurando que el equipo trabaje en lo más valioso para el negocio.
+El Product Owner es responsable de priorizar y refinar los elementos del product backlog para maximizar el valor del producto, asegurando que el equipo trabaje en lo más valioso para el negocio.
 
 ## 3.¿Qué actividades se realizan durante la planificación del sprint (Sprint Planning)?
-Respuesta: En la planificación del sprint, el equipo Scrum define qué elementos del backlog se compromete a completar y establece cómo los llevará a cabo durante el sprint.
+En la planificación del sprint, el equipo Scrum define qué elementos del backlog se compromete a completar y establece cómo los llevará a cabo durante el sprint.
 
 ## 4.¿Cuál es el propósito del Daily Scrum y cuánto debe durar?
-Respuesta: El Daily Scrum es una reunión diaria de 15 minutos donde el equipo sincroniza el trabajo, identifica bloqueos y organiza el plan de acción para las siguientes 24 horas.
+El Daily Scrum es una reunión diaria de 15 minutos donde el equipo sincroniza el trabajo, identifica bloqueos y organiza el plan de acción para las siguientes 24 horas.
 
 ## 5.¿Por qué es importante la Sprint Review y qué se presenta en ella?
-Respuesta: La Sprint Review permite al equipo mostrar el incremento del producto a los stakeholders, recoger feedback y ajustar el backlog según las nuevas necesidades o descubrimientos.
+La Sprint Review permite al equipo mostrar el incremento del producto a los stakeholders, recoger feedback y ajustar el backlog según las nuevas necesidades o descubrimientos.
 
-**Enlaces de interés**
+# **Enlaces de interés**
+## [Roles en Scrum – Atlassian ](https://www.atlassian.com/agile/scrum/roles)
+→ Descripción detallada de las responsabilidades del Scrum Master, Product Owner y Developers.
+
+## [Eventos de Scrum – Mountain Goat Software ](https://www.mountaingoatsoftware.com/agile/scrum/scrum-meetings)
+→ Explicación práctica y ejemplos reales de cada reunión Scrum, como Sprint Planning y Daily Scrum.
