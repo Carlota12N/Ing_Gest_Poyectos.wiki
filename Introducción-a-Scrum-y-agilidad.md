@@ -47,5 +47,6 @@ Proceso de generar y entregar funcionalidades útiles para el cliente de forma r
 
 
 # **Diagrama conceptual**
+![Diagrama conceptual](file:///C:/Users/carlo/Downloads/267f0d0b-3038-4f6c-8bba-7cd5ad8b148f.png)
 # **Preguntas de comprensión**
 # **Enlaces de interés**
