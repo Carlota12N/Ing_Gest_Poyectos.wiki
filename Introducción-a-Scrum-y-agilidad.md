@@ -76,8 +76,8 @@ Documento fundacional del movimiento ágil, donde se establecen los valores y pr
 ## [Srum Guide](https://scrumguides.org/index.html)
 Guía oficial escrita por los creadores de Scrum (Ken Schwaber y Jeff Sutherland), ideal para entender los conceptos básicos y su aplicación.
 
-## Historia del Manifiesto Ágil
+## [Historia del Manifiesto Ágil](https://www.agilealliance.org/agile101/the-agile-manifesto/)
 Breve recorrido sobre cómo se gestó el Manifiesto Ágil y su impacto en el desarrollo de software y la gestión de proyectos.
 
-## ¿Qué es Scrum?
+## [¿Qué es Scrum?](https://www.scrum.org/learning-series/what-is-scrum/)
 Introducción clara y actualizada a los fundamentos de Scrum desde una fuente confiable.
