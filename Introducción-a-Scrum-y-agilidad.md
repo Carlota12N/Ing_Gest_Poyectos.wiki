@@ -69,3 +69,15 @@ Entre los beneficios se destacan: mayor visibilidad del avance del trabajo, mejo
 
 Una organización debe fomentar la transparencia, la confianza en los equipos, la autonomía, la aceptación del error como parte del aprendizaje y la apertura al cambio. También es fundamental abandonar el control jerárquico estricto y adoptar una cultura basada en colaboración, empoderamiento y enfoque en el cliente.
 # **Enlaces de interés**
+
+## [Manifiesto Ágil](https://agilemanifesto.org/iso/es/manifesto.html)
+Documento fundacional del movimiento ágil, donde se establecen los valores y principios fundamentales.
+
+## [Srum Guide](https://scrumguides.org/index.html)
+Guía oficial escrita por los creadores de Scrum (Ken Schwaber y Jeff Sutherland), ideal para entender los conceptos básicos y su aplicación.
+
+## Historia del Manifiesto Ágil
+Breve recorrido sobre cómo se gestó el Manifiesto Ágil y su impacto en el desarrollo de software y la gestión de proyectos.
+
+## ¿Qué es Scrum?
+Introducción clara y actualizada a los fundamentos de Scrum desde una fuente confiable.
