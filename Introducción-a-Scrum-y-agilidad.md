@@ -9,6 +9,43 @@ Casos reales de empresas como Spotify, Google o ING demuestran cómo Scrum ha pe
 En resumen, Scrum ofrece ventajas clave como la entrega iterativa, la transparencia en el proceso, la mejora continua y la autoorganización de los equipos, posicionándose como una metodología altamente efectiva para entornos complejos y cambiantes.
 
 # **Glosario de términos**
+## Agilidad
+Capacidad de adaptarse rápidamente a cambios mediante procesos flexibles y colaborativos en la gestión de proyectos.
+
+## Manifiesto Ágil
+Documento fundacional publicado en 2001 que define los valores y principios de las metodologías ágiles.
+
+## Scrum
+Marco de trabajo ágil que organiza el trabajo en ciclos cortos llamados sprints, con roles y eventos definidos.
+
+## Sprint
+Iteración de tiempo fijo (normalmente 2-4 semanas) donde se desarrolla y entrega una parte funcional del producto.
+
+## Waterfall (Modelo en Cascada)
+Enfoque tradicional de gestión de proyectos donde las fases (análisis, diseño, desarrollo, pruebas, etc.) se completan secuencialmente.
+
+## Kanban
+Método ágil enfocado en el flujo continuo de trabajo visualizado en un tablero, sin iteraciones fijas.
+
+## Productividad
+Medida de la eficiencia con la que un equipo convierte ideas o requerimientos en resultados funcionales.
+
+## Iteración
+Ciclo repetitivo de desarrollo en el que se entrega una parte del producto y se mejora progresivamente.
+
+## Transparencia
+Principio ágil que promueve que todo el equipo tenga visibilidad sobre el progreso y los problemas del proyecto.
+
+## Mejora Continua
+Práctica de revisar y optimizar regularmente los procesos de trabajo para incrementar la calidad y eficiencia.
+
+## Autoorganización
+Capacidad de un equipo para gestionar su propio trabajo sin necesidad de supervisión constante.
+
+## Entrega de Valor
+Proceso de generar y entregar funcionalidades útiles para el cliente de forma rápida y constante.
+
+
 # **Diagrama conceptual**
 # **Preguntas de comprensión**
 # **Enlaces de interés**
