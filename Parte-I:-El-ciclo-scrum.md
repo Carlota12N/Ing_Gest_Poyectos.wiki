@@ -10,6 +10,36 @@ Al finalizar el sprint, se celebra la **Sprint Review**, donde se presenta el in
 En conjunto, esta épica proporciona una guía clara y estructurada para implementar Scrum de forma efectiva, promoviendo colaboración, transparencia y entrega continua de valor.
 
 **Glosario de términos**
+## Scrum Master:
+Facilitador del equipo Scrum, responsable de asegurar que se sigan los principios y prácticas de Scrum. Elimina obstáculos y promueve la mejora continua.
+
+## Product Owner (PO):
+Responsable de definir y priorizar el trabajo en el product backlog. Representa los intereses del cliente y maximiza el valor del producto.
+
+## Developers:
+Miembros del equipo encargados de transformar los elementos del backlog en incrementos funcionales durante el sprint.
+
+## Product Backlog:
+Lista priorizada de requisitos o funcionalidades del producto. Es un documento vivo que evoluciona continuamente.
+
+## Sprint Planning:
+Reunión inicial de cada sprint donde el equipo define qué trabajo realizará y cómo lo abordará.
+
+## Daily Scrum:
+Reunión diaria de 15 minutos donde el equipo sincroniza esfuerzos, identifica bloqueos y planifica las siguientes 24 horas.
+
+## Sprint Review:
+Evento al final del sprint donde el equipo presenta lo construido a los stakeholders y recoge feedback.
+
+## Sprint Retrospective:
+Reunión interna posterior al Sprint Review, destinada a reflexionar sobre el proceso y mejorar en el siguiente ciclo.
+
+## Incremento:
+Resultado del trabajo realizado durante un sprint. Debe ser funcional, usable y cumplir con la definición de "Hecho".
+
+## Definition of Done (DoD):
+Criterios acordados que determinan cuándo una tarea o historia está completamente terminada.
+
 **Diagrama conceptual**
 **Preguntas de comprensión**
 **Enlaces de interés**
