@@ -47,6 +47,25 @@ Proceso de generar y entregar funcionalidades útiles para el cliente de forma r
 
 
 # **Diagrama conceptual**
-![Diagrama conceptual](file:///C:/Users/carlo/Downloads/267f0d0b-3038-4f6c-8bba-7cd5ad8b148f.png)
+
 # **Preguntas de comprensión**
+## 1. ¿Qué motivaciones dieron origen al Manifiesto Ágil y qué problemas buscaba resolver en la gestión tradicional de proyectos?
+
+El Manifiesto Ágil nació como respuesta a las limitaciones del enfoque tradicional en cascada (Waterfall), donde los procesos rígidos, la planificación excesiva y la falta de flexibilidad solían generar entregas tardías, productos que no satisfacían al cliente y equipos poco motivados. Los firmantes del manifiesto, un grupo de expertos en desarrollo de software, buscaban formas más efectivas de trabajar colaborativamente, adaptarse al cambio y entregar valor continuo al cliente.
+
+## 2. ¿Cuáles son las diferencias clave entre Scrum y otros enfoques como el modelo en cascada (Waterfall)?
+
+Scrum se basa en ciclos iterativos e incrementales llamados sprints, donde el trabajo se adapta según el feedback frecuente. A diferencia del modelo en cascada, donde se definen todos los requisitos al principio y se sigue una secuencia lineal (análisis → diseño → desarrollo → pruebas → entrega), Scrum promueve la inspección constante, la colaboración diaria y la entrega de valor parcial pero funcional desde etapas tempranas.
+
+## 3. ¿Cómo define el libro la agilidad en el contexto organizacional y por qué es considerada esencial en entornos de cambio constante?
+
+La agilidad se define como la capacidad de una organización para adaptarse rápidamente al cambio, responder al entorno y entregar valor de forma continua. En contextos donde las necesidades del cliente y del mercado cambian con frecuencia, ser ágil permite reaccionar a tiempo, ajustando el rumbo sin grandes costos ni pérdidas de valor. La agilidad fomenta una cultura de mejora continua, aprendizaje y colaboración.
+
+## 4. ¿Qué beneficios aporta Scrum a las empresas que lo implementan según los ejemplos mencionados en esta parte del libro?
+
+Entre los beneficios se destacan: mayor visibilidad del avance del trabajo, mejora en la comunicación interna, detección temprana de problemas, aumento del compromiso del equipo y una mayor satisfacción del cliente. Las empresas que adoptan Scrum logran entregar productos de mayor calidad en menos tiempo y adaptarse mejor a los cambios en los requisitos.
+
+## 5. ¿Qué elementos culturales o de mentalidad deben cambiarse en una organización para adoptar Scrum de manera efectiva?
+
+Una organización debe fomentar la transparencia, la confianza en los equipos, la autonomía, la aceptación del error como parte del aprendizaje y la apertura al cambio. También es fundamental abandonar el control jerárquico estricto y adoptar una cultura basada en colaboración, empoderamiento y enfoque en el cliente.
 # **Enlaces de interés**
