@@ -1,6 +1,6 @@
 Somos el equipo de trabajo 101 de la Universidad de Burgos del Grado de Ingeniería de la Salud
 
-**Paula Quirós Mastache, Carlota García Fernández y Naroa Supervía Basagoiti**
+**Paula Quirós Mastache (@PaulaQuirosMastache), Carlota García Fernández (@Carlota12N) y Naroa Supervía Basagoiti (@naroasupervia)**
 
 Como estudiantes vamos a crear de manera colaborativa una Wiki que ayude a comprender la gestión de proyecto ágil y a la metodología Scrum. 
 
