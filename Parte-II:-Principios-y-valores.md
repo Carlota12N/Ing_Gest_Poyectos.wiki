@@ -66,3 +66,7 @@ Algunos desafíos incluyen la resistencia al cambio, culturas organizacionales r
 El Scrum Master actúa como líder-servicio, promoviendo la adopción de los valores, facilitando la colaboración, eliminando impedimentos y guiando al equipo hacia una cultura ágil.
 
 # **Enlaces de interés**
+## [Scrum Alliance – Cultura y Liderazgo Ágil ](https://resources.scrumalliance.org)
+Buenas prácticas sobre cómo fomentar una cultura ágil en equipos y empresas.
+## [ "Scrum: The Art of Doing Twice the Work in Half the Time" – Jeff Sutherland ](https://www.goodreads.com/book/show/19288230-scrum)
+Libro que explora cómo los principios y valores son esenciales para equipos de alto rendimiento.
