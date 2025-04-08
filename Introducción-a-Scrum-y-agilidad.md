@@ -47,34 +47,33 @@ Proceso de generar y entregar funcionalidades útiles para el cliente de forma r
 
 
 # **Diagrama conceptual**
+
+```mermaid
 graph TD
     A[SCRUM Y AGILIDAD]
-    
-    A --> B[Manifiesto Ágil]
-    B --> C[Define valores y principios]
-    C --> D[Metodologías tradicionales]
-    
-    A --> E[Scrum]
-    E --> F[Usa sprints y roles]
-    F --> D
 
-    A --> G[Beneficios]
-    G --> H[
+    A --> B[Manifiesto Ágil]
+    A --> C[Scrum]
+    A --> D[Beneficios]
+    A --> E[Casos de éxito]
+
+    B --> F[Define valores y principios]
+    F --> G[Metodologías tradicionales]
+
+    C --> H[Usa sprints y roles]
+    H --> G
+
+    G --> I[Planificación rígida y secuencial por fases]
+    I --> J[Se diferencia de<br>Kanban<br>Waterfall]
+
+    D --> K[
         Adaptabilidad<br>
         Entrega iterativa<br>
         Mejora continua
     ]
-    
-    A --> I[Casos de éxito]
-    I --> J[Empresas como]
-    J --> K[
-        - Spotify<br>
-        - ING<br>
-        - Google
-    ]
-    
-    D --> L[Planificación rígida y secuencial por fases]
-    L --> M[Se diferencia de<br>Kanban<br>Waterfall]
+
+    E --> L[Empresas como]
+    L --> M[Spotify<br>ING<br>Google]
 
 # **Preguntas de comprensión**
 ## 1. ¿Qué motivaciones dieron origen al Manifiesto Ágil y qué problemas buscaba resolver en la gestión tradicional de proyectos?
