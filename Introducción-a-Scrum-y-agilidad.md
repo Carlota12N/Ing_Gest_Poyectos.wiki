@@ -49,7 +49,7 @@ Proceso de generar y entregar funcionalidades útiles para el cliente de forma r
 # **Diagrama conceptual**
 %%{init: {"theme": "base", "themeVariables": { "primaryColor": "#fdf0dc", "edgeLabelBackground":"#ffffff", "nodeBorder":"#2c3e50", "fontSize": "14px"}}}%%
 
-mermaid graph TD;
+graph TD
     A([📘 SCRUM Y AGILIDAD]):::main
 
     A --> B([📜 Manifiesto Ágil]):::box
@@ -61,14 +61,14 @@ mermaid graph TD;
     F --> D
 
     A --> G([🎁 Beneficios]):::box
-    G --> H([🔄 Adaptabilidad<br>📦 Entrega iterativa<br>♻️ Mejora continua]):::highlight
+    G --> H([🔄 Adaptabilidad \n 📦 Entrega iterativa \n ♻️ Mejora continua]):::highlight
 
     A --> I([🏆 Casos de éxito]):::box
-    I --> J({🏢 Empresas como}):::diamond
-    J --> K([⭐ Spotify<br>⭐ ING<br>⭐ Google]):::star
+    I --> J{{🏢 Empresas como}}:::diamond
+    J --> K([⭐ Spotify \n ⭐ ING \n ⭐ Google]):::star
 
-    D --> L([📏 Planificación rígida<br>y secuencial por fases]):::box
-    L --> M([🆚 Se diferencia de:<br>📌 Kanban<br>📌 Waterfall]):::cloud
+    D --> L([📏 Planificación rígida \n y secuencial por fases]):::box
+    L --> M([🆚 Se diferencia de: \n 📌 Kanban \n 📌 Waterfall]):::cloud
 
     classDef main fill:#fdf0dc,stroke:#2c3e50,stroke-width:2px,font-weight:bold;
     classDef box fill:#fdf0dc,stroke:#2c3e50,stroke-width:1px;
@@ -76,7 +76,6 @@ mermaid graph TD;
     classDef cloud fill:#e6f7ff,stroke:#2c3e50,stroke-width:1px,stroke-dasharray: 5 5;
     classDef diamond shape:diamond,fill:#fdf0dc,stroke:#2c3e50,stroke-width:1px;
     classDef star fill:#e3ffe0,stroke:#2c3e50,stroke-width:1px;
-
 
 # **Preguntas de comprensión**
 ## 1. ¿Qué motivaciones dieron origen al Manifiesto Ágil y qué problemas buscaba resolver en la gestión tradicional de proyectos?
