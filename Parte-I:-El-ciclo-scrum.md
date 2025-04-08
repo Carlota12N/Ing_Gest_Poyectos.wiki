@@ -41,6 +41,7 @@ Resultado del trabajo realizado durante un sprint. Debe ser funcional, usable y 
 Criterios acordados que determinan cuándo una tarea o historia está completamente terminada.
 
 # **Diagrama conceptual**
+```mermaid
 graph TD
     A[El Ciclo Scrum]
 
