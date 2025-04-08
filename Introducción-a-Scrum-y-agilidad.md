@@ -47,35 +47,34 @@ Proceso de generar y entregar funcionalidades útiles para el cliente de forma r
 
 
 # **Diagrama conceptual**
-%%{init: {"theme": "base", "themeVariables": { "primaryColor": "#fdf0dc", "edgeLabelBackground":"#ffffff", "nodeBorder":"#2c3e50", "fontSize": "14px"}}}%%
-
 graph TD
-    A([📘 SCRUM Y AGILIDAD]):::main
-
-    A --> B([📜 Manifiesto Ágil]):::box
-    B --> C([🎯 Define valores y principios]):::box
-    C --> D([🔧 Metodologías tradicionales]):::box
+    A[SCRUM Y AGILIDAD]
     
-    A --> E([📊 Scrum]):::box
-    E --> F([🧩 Usa sprints y roles]):::box
+    A --> B[Manifiesto Ágil]
+    B --> C[Define valores y principios]
+    C --> D[Metodologías tradicionales]
+    
+    A --> E[Scrum]
+    E --> F[Usa sprints y roles]
     F --> D
 
-    A --> G([🎁 Beneficios]):::box
-    G --> H([🔄 Adaptabilidad \n 📦 Entrega iterativa \n ♻️ Mejora continua]):::highlight
-
-    A --> I([🏆 Casos de éxito]):::box
-    I --> J{{🏢 Empresas como}}:::diamond
-    J --> K([⭐ Spotify \n ⭐ ING \n ⭐ Google]):::star
-
-    D --> L([📏 Planificación rígida \n y secuencial por fases]):::box
-    L --> M([🆚 Se diferencia de: \n 📌 Kanban \n 📌 Waterfall]):::cloud
-
-    classDef main fill:#fdf0dc,stroke:#2c3e50,stroke-width:2px,font-weight:bold;
-    classDef box fill:#fdf0dc,stroke:#2c3e50,stroke-width:1px;
-    classDef highlight fill:#fff5cc,stroke:#2c3e50,stroke-width:1px;
-    classDef cloud fill:#e6f7ff,stroke:#2c3e50,stroke-width:1px,stroke-dasharray: 5 5;
-    classDef diamond shape:diamond,fill:#fdf0dc,stroke:#2c3e50,stroke-width:1px;
-    classDef star fill:#e3ffe0,stroke:#2c3e50,stroke-width:1px;
+    A --> G[Beneficios]
+    G --> H[
+        Adaptabilidad<br>
+        Entrega iterativa<br>
+        Mejora continua
+    ]
+    
+    A --> I[Casos de éxito]
+    I --> J[Empresas como]
+    J --> K[
+        - Spotify<br>
+        - ING<br>
+        - Google
+    ]
+    
+    D --> L[Planificación rígida y secuencial por fases]
+    L --> M[Se diferencia de<br>Kanban<br>Waterfall]
 
 # **Preguntas de comprensión**
 ## 1. ¿Qué motivaciones dieron origen al Manifiesto Ágil y qué problemas buscaba resolver en la gestión tradicional de proyectos?
