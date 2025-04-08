@@ -41,6 +41,55 @@ Resultado del trabajo realizado durante un sprint. Debe ser funcional, usable y 
 Criterios acordados que determinan cuándo una tarea o historia está completamente terminada.
 
 # **Diagrama conceptual**
+graph TD
+    A[Principios y Valores de Scrum]
+
+    A1[Principios]
+    A2[Valores]
+
+    A --> A1
+    A --> A2
+
+    A1 --> B1[Transparencia]
+    A1 --> B2[Inspección]
+    A1 --> B3[Adaptación]
+
+    B1 --> C1["Permite comprender el estado real del proyecto"]
+    B2 --> C2["Impulsa la mejora continua"]
+    B3 --> C3["Facilita la respuesta rápida a cambios"]
+
+    A2 --> D1[Compromiso]
+    A2 --> D2[Coraje]
+    A2 --> D3[Respeto]
+    A2 --> D4[Enfoque]
+    A2 --> D5[Apertura]
+
+    D1 --> E1["El equipo asume responsabilidad por los objetivos"]
+    D2 --> E2["Se afrontan desafíos sin temor"]
+    D3 --> E3["Se valoran ideas y aportes de todos"]
+    D4 --> E4["Se prioriza lo más valioso para el cliente"]
+    D5 --> E5["Se comparten problemas y se acepta la retroalimentación"]
+
+    C1 --> F1["Base para una buena Inspección"]
+    C2 --> F2["Detecta desviaciones a tiempo"]
+    C3 --> F3["Minimiza desperdicio de tiempo y recursos"]
+
+    subgraph Impacto de los Principios
+        C1
+        C2
+        C3
+        F1
+        F2
+        F3
+    end
+
+    subgraph Cultura Scrum
+        E1
+        E2
+        E3
+        E4
+        E5
+    end
 
 # **Preguntas de comprensión**
 ## 1. ¿Cuál es el rol principal del Scrum Master dentro del equipo?
