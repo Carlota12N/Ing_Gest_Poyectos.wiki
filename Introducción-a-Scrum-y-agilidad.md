@@ -47,45 +47,36 @@ Proceso de generar y entregar funcionalidades útiles para el cliente de forma r
 
 
 # **Diagrama conceptual**
-```mermaid
-graph TD;
-A[TITULO SPRINT] --> B[HISTORIA 1];
-A --> C[HISTORIA 2];
-A --> D[HISTORIA 3];
-A --> E[HISTORIA 4];
+%%{init: {"theme": "base", "themeVariables": { "primaryColor": "#fdf0dc", "edgeLabelBackground":"#ffffff", "nodeBorder":"#2c3e50", "fontSize": "14px"}}}%%
 
-B --> B1[TAREA 1.1];
-B --> B2[TAREA 1.2];
-B --> B3[TAREA 1.3];
+graph TD
+    A([📘 SCRUM Y AGILIDAD]):::main
 
-C --> C1[TAREA 2.1];
-C --> C2[TAREA 2.2];
-C --> C3[TAREA 2.3]
+    A --> B([📜 Manifiesto Ágil]):::box
+    B --> C([🎯 Define valores y principios]):::box
+    C --> D([🔧 Metodologías tradicionales]):::box
+    
+    A --> E([📊 Scrum]):::box
+    E --> F([🧩 Usa sprints y roles]):::box
+    F --> D
 
-D --> D1[TAREA 3.1];
-D --> D2[TAREA 3.2];
-D --> D3[TAREA 3.3];
+    A --> G([🎁 Beneficios]):::box
+    G --> H([🔄 Adaptabilidad<br>📦 Entrega iterativa<br>♻️ Mejora continua]):::highlight
 
-E --> E1[TAREA 4.1 ];
-E --> E2[TAREA 4.2 ];
+    A --> I([🏆 Casos de éxito]):::box
+    I --> J({🏢 Empresas como}):::diamond
+    J --> K([⭐ Spotify<br>⭐ ING<br>⭐ Google]):::star
 
-%% Colores
-style A fill:#81D4FA,stroke:#0288D1,stroke-width:2px
-style B fill:#A5D6A7,stroke:#388E3C,stroke-width:2px
-style C fill:#FFF59D,stroke:#FBC02D,stroke-width:2px
-style D fill:#FFCDD2,stroke:#D32F2F,stroke-width:2px
-style D fill:#D1C4E9,stroke:#673AB7,stroke-width:2px
-style B1 fill:#C8E6C9,stroke:#A5D6A7,stroke-width:2px
-style B2 fill:#C8E6C9,stroke:#A5D6A7,stroke-width:2px
-style B3 fill:#C8E6C9,stroke:#A5D6A7,stroke-width:2px
-style C1 fill:#FFF9C4,stroke:#FFF59D,stroke-width:2px
-style C2 fill:#FFF9C4,stroke:#FFF59D,stroke-width:2px
-style C3 fill:#FFF9C4,stroke:#FFF59D,stroke-width:2px
-style D1 fill:#FFEBEE,stroke:#FFCDD2,stroke-width:2px
-style D2 fill:#FFEBEE,stroke:#FFCDD2,stroke-width:2px
-style D3 fill:#FFEBEE,stroke:#FFCDD2,stroke-width:2px
-style E1 fill:#EDE7F6,stroke:#D1C4E9,stroke-width:2px
-style E2 fill:#EDE7F6,stroke:#D1C4E9,stroke-width:2px
+    D --> L([📏 Planificación rígida<br>y secuencial por fases]):::box
+    L --> M([🆚 Se diferencia de:<br>📌 Kanban<br>📌 Waterfall]):::cloud
+
+    classDef main fill:#fdf0dc,stroke:#2c3e50,stroke-width:2px,font-weight:bold;
+    classDef box fill:#fdf0dc,stroke:#2c3e50,stroke-width:1px;
+    classDef highlight fill:#fff5cc,stroke:#2c3e50,stroke-width:1px;
+    classDef cloud fill:#e6f7ff,stroke:#2c3e50,stroke-width:1px,stroke-dasharray: 5 5;
+    classDef diamond shape:diamond,fill:#fdf0dc,stroke:#2c3e50,stroke-width:1px;
+    classDef star fill:#e3ffe0,stroke:#2c3e50,stroke-width:1px;
+
 
 # **Preguntas de comprensión**
 ## 1. ¿Qué motivaciones dieron origen al Manifiesto Ágil y qué problemas buscaba resolver en la gestión tradicional de proyectos?
