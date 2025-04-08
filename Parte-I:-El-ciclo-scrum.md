@@ -45,42 +45,47 @@ Criterios acordados que determinan cuándo una tarea o historia está completame
 graph TD
       A[Ciclo Scrum]
 
-  subgraph Roles
-    A1[Scrum Master]
-    A2[Product Owner]
-    A3[Development Team]
-  end
+  %% Grupos principales
+  A --> R[Roles]
+  A --> AR[Artefactos]
+  A --> E[Eventos]
 
-  subgraph Artefactos
-    B1[Product Backlog]
-    B2[Sprint Backlog]
-    B3[Incremento]
-  end
+  %% Roles
+  R --> SM[Scrum Master]
+  R --> PO[Product Owner]
+  R --> DT[Development Team]
 
-  subgraph Eventos
-    C1[Sprint]
-    C2[Sprint Planning]
-    C3[Daily Scrum]
-    C4[Sprint Review]
-    C5[Sprint Retrospective]
-  end
+  SM --> SM_desc[Facilita eventos, elimina bloqueos, promueve mejora continua]
+  PO --> PO_desc[Gestiona Product Backlog, prioriza valor]
+  DT --> DT_desc[Equipo autoorganizado, crea el incremento]
 
-  A --> Roles
-  A --> Artefactos
-  A --> Eventos
+  %% Artefactos
+  AR --> PB[Product Backlog]
+  AR --> SB[Sprint Backlog]
+  AR --> INC[Incremento]
 
-  A1 --> C3
-  A2 --> B1
-  A3 --> B2
+  PB --> PB_desc[Lista priorizada de necesidades del producto]
+  SB --> SB_desc[Tareas del Sprint actual]
+  INC --> INC_desc[Producto potencialmente entregable]
 
-  C1 --> B3
-  C2 --> B2
-  C3 --> B2
-  C4 --> B3
-  C5 --> A
+  %% Eventos
+  E --> S[Sprint]
+  S --> SP[Sprint Planning]
+  S --> DS[Daily Scrum]
+  S --> SR[Sprint Review]
+  S --> RT[Sprint Retrospective]
 
-  B1 --> B2
-  B2 --> B3
+  SP --> SP_desc[¿Qué se hará y cómo?]
+  DS --> DS_desc[Reunión diaria de sincronización (15 min)]
+  SR --> SR_desc[Presentación del incremento y feedback]
+  RT --> RT_desc[Reflexión y mejora del proceso]
+
+  %% Relaciones entre elementos
+  PO --> PB
+  DT --> SB
+  SB --> INC
+  INC --> SR
+  SM --> DS
 ```
 
 # **Preguntas de comprensión**
