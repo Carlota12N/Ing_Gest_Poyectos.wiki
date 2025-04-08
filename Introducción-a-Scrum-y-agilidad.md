@@ -74,6 +74,7 @@ graph TD
 
     E --> L[Empresas como]
     L --> M[Spotify<br>ING<br>Google]
+```
 
 # **Preguntas de comprensión**
 ## 1. ¿Qué motivaciones dieron origen al Manifiesto Ágil y qué problemas buscaba resolver en la gestión tradicional de proyectos?
