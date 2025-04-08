@@ -49,7 +49,7 @@ Proceso de generar y entregar funcionalidades útiles para el cliente de forma r
 # **Diagrama conceptual**
 %%{init: {"theme": "base", "themeVariables": { "primaryColor": "#fdf0dc", "edgeLabelBackground":"#ffffff", "nodeBorder":"#2c3e50", "fontSize": "14px"}}}%%
 
-graph TD
+mermaid graph TD;
     A([📘 SCRUM Y AGILIDAD]):::main
 
     A --> B([📜 Manifiesto Ágil]):::box
