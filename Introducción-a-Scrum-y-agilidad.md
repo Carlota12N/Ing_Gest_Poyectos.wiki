@@ -47,45 +47,7 @@ Proceso de generar y entregar funcionalidades útiles para el cliente de forma r
 
 
 # **Diagrama conceptual**
-```mermaid
-graph TD;
-A[Introducción a Scrum y agilidad] --> B[Investigación de la historia de la agilidad y su impacto en la gestión de proyectos];
-A --> C[Beneficios clave de Scrum frente a metodologías tradicionales];
-A --> D[Fundamentos de Scrum y su diferencia con otras metodologías];
-A --> E[Casos de éxito en empresas que implementaron Scrum];
 
-B --> B1[TAREA 1.1];
-B --> B2[TAREA 1.2];
-B --> B3[TAREA 1.3];
-
-C --> C1[TAREA 2.1];
-C --> C2[TAREA 2.2];
-C --> C3[TAREA 2.3]
-
-D --> D1[TAREA 3.1];
-D --> D2[TAREA 3.2];
-D --> D3[TAREA 3.3];
-
-E --> E1[TAREA 4.1 ];
-E --> E2[TAREA 4.2 ];
-
-%% Colores
-style A fill:#81D4FA,stroke:#0288D1,stroke-width:2px
-style B fill:#A5D6A7,stroke:#388E3C,stroke-width:2px
-style C fill:#FFF59D,stroke:#FBC02D,stroke-width:2px
-style D fill:#FFCDD2,stroke:#D32F2F,stroke-width:2px
-style D fill:#D1C4E9,stroke:#673AB7,stroke-width:2px
-style B1 fill:#C8E6C9,stroke:#A5D6A7,stroke-width:2px
-style B2 fill:#C8E6C9,stroke:#A5D6A7,stroke-width:2px
-style B3 fill:#C8E6C9,stroke:#A5D6A7,stroke-width:2px
-style C1 fill:#FFF9C4,stroke:#FFF59D,stroke-width:2px
-style C2 fill:#FFF9C4,stroke:#FFF59D,stroke-width:2px
-style C3 fill:#FFF9C4,stroke:#FFF59D,stroke-width:2px
-style D1 fill:#FFEBEE,stroke:#FFCDD2,stroke-width:2px
-style D2 fill:#FFEBEE,stroke:#FFCDD2,stroke-width:2px
-style D3 fill:#FFEBEE,stroke:#FFCDD2,stroke-width:2px
-style E1 fill:#EDE7F6,stroke:#D1C4E9,stroke-width:2px
-style E2 fill:#EDE7F6,stroke:#D1C4E9,stroke-width:2px
 
 # **Preguntas de comprensión**
 ## 1. ¿Qué motivaciones dieron origen al Manifiesto Ágil y qué problemas buscaba resolver en la gestión tradicional de proyectos?
