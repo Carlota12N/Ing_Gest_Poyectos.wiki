@@ -63,7 +63,7 @@ graph TD
     C --> H[Usa sprints y roles]
     H --> G
 
-    G --> I[Planificación rígida y secuencial por fases]
+    G --> I[Planificación rígida <br> y secuencial por fases]
     I --> J[Se diferencia de<br>Kanban<br>Waterfall]
 
     D --> K[
