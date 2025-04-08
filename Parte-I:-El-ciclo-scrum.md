@@ -43,62 +43,44 @@ Criterios acordados que determinan cuándo una tarea o historia está completame
 # **Diagrama conceptual**
 ```mermaid
 graph TD
-    A[El Ciclo Scrum]
+      A[Ciclo Scrum]
 
-    A --> A1[Roles Scrum]
-    A --> A2[Eventos Scrum]
-    A --> A3[Artefactos Scrum]
+  subgraph Roles
+    A1[Scrum Master]
+    A2[Product Owner]
+    A3[Development Team]
+  end
 
-    %% Roles
-    A1 --> B1[Scrum Master]
-    A1 --> B2[Product Owner]
-    A1 --> B3[Equipo de Desarrollo]
+  subgraph Artefactos
+    B1[Product Backlog]
+    B2[Sprint Backlog]
+    B3[Incremento]
+  end
 
-    B1 --> C1["Facilita el proceso Scrum"]
-    B1 --> C2["Elimina impedimentos"]
-    B1 --> C3["Promueve la mejora continua"]
+  subgraph Eventos
+    C1[Sprint]
+    C2[Sprint Planning]
+    C3[Daily Scrum]
+    C4[Sprint Review]
+    C5[Sprint Retrospective]
+  end
 
-    B2 --> C4["Gestiona el Product Backlog"]
-    B2 --> C5["Maximiza el valor del producto"]
-    B2 --> C6["Representa la voz del cliente"]
+  A --> Roles
+  A --> Artefactos
+  A --> Eventos
 
-    B3 --> C7["Desarrolla el Incremento"]
-    B3 --> C8["Autogestionado y multifuncional"]
-    B3 --> C9["Colabora con el Product Owner y Scrum Master"]
+  A1 --> C3
+  A2 --> B1
+  A3 --> B2
 
-    %% Eventos
-    A2 --> D1[Sprint]
-    A2 --> D2[Planificación del Sprint]
-    A2 --> D3[Daily Scrum]
-    A2 --> D4[Revisión del Sprint]
-    A2 --> D5[Retrospectiva del Sprint]
+  C1 --> B3
+  C2 --> B2
+  C3 --> B2
+  C4 --> B3
+  C5 --> A
 
-    D1 --> E1["Contenedor de todo el trabajo"]
-    D2 --> E2["Se define qué se va a entregar y cómo se hará"]
-    D3 --> E3["Revisión diaria del progreso"]
-    D4 --> E4["Se inspecciona el Incremento"]
-    D5 --> E5["Se mejora el proceso"]
-
-    %% Artefactos
-    A3 --> F1[Product Backlog]
-    A3 --> F2[Sprint Backlog]
-    A3 --> F3[Incremento]
-
-    F1 --> G1["Lista priorizada de necesidades del producto"]
-    F2 --> G2["Tareas del Sprint actual"]
-    F3 --> G3["Resultado potencialmente entregable"]
-
-    F1 --> G4["Refinado continuamente"]
-    F2 --> G5["Actualizado durante el Sprint"]
-    F3 --> G6["Debe cumplir con la Definition of Done"]
-
-    %% Relación entre elementos
-    D2 --> F2
-    D4 --> F3
-    D1 --> F3
-    B2 --> F1
-    B3 --> F2
-    B3 --> F3
+  B1 --> B2
+  B2 --> B3
 ```
 
 # **Preguntas de comprensión**
