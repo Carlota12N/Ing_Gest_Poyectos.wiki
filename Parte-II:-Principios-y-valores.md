@@ -99,6 +99,7 @@ graph TD
         E4
         E5
     end
+```
 
 # **Preguntas de comprensión**
 ## ¿Cuáles son los cinco valores fundamentales de Scrum y qué papel cumplen en el equipo?
