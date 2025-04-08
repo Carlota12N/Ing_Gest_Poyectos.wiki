@@ -63,9 +63,9 @@ graph TD
     A1 --> B2[Inspección]
     A1 --> B3[Adaptación]
 
-    B1 --> C1["Permite comprender el estado real del proyecto"]
+    B1 --> C1["Permite comprender el <br> estado real del proyecto"]
     B2 --> C2["Impulsa la mejora continua"]
-    B3 --> C3["Facilita la respuesta rápida a cambios"]
+    B3 --> C3["Facilita la respuesta rápida <br> a cambios"]
 
     A2 --> D1[Compromiso]
     A2 --> D2[Coraje]
@@ -73,15 +73,15 @@ graph TD
     A2 --> D4[Enfoque]
     A2 --> D5[Apertura]
 
-    D1 --> E1["El equipo asume responsabilidad por los objetivos"]
-    D2 --> E2["Se afrontan desafíos sin temor"]
-    D3 --> E3["Se valoran ideas y aportes de todos"]
-    D4 --> E4["Se prioriza lo más valioso para el cliente"]
-    D5 --> E5["Se comparten problemas y se acepta la retroalimentación"]
+    D1 --> E1["El equipo asume responsabilidad <br> por los objetivos"]
+    D2 --> E2["Se afrontan desafíos <br> sin temor"]
+    D3 --> E3["Se valoran ideas y <br> aportes de todos"]
+    D4 --> E4["Se prioriza lo más <br> valioso para el cliente"]
+    D5 --> E5["Se comparten problemas <br> y se acepta la retroalimentación"]
 
     C1 --> F1["Base para una buena Inspección"]
     C2 --> F2["Detecta desviaciones a tiempo"]
-    C3 --> F3["Minimiza desperdicio de tiempo y recursos"]
+    C3 --> F3["Minimiza desperdicio <br> de tiempo y recursos"]
 
     subgraph Impacto de los Principios
         C1
