@@ -99,7 +99,7 @@ graph TD
     B2 --> F1
     B3 --> F2
     B3 --> F3
-
+```
 
 # **Preguntas de comprensión**
 ## 1. ¿Cuál es el rol principal del Scrum Master dentro del equipo?
